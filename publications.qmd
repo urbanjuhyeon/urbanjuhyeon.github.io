@@ -29,12 +29,11 @@ include-in-header:
 
 ## Journal Articles
 
-**Park, J.**, Jeong, J., & Kim, J. (in press). [What consumers rate highly and what stays open: Sensory experience and business continuity in Seoul's commercial districts]{.ptitle}. *Cities*.
+**Park, J.**, Jeong, J., & Kim, J. (in press). What consumers rate highly and what stays open: Sensory experience and business continuity in Seoul's commercial districts. *Cities*.
 
 **Park, J.**, & Kim, J. (2026). [WiFi sensing for urban analytics: An open-source R toolkit](https://doi.org/10.1177/23998083261492368){.ptitle}. *Environment and Planning B: Urban Analytics and City Science*. Advance online publication.
 
-**박주현** (2026). "[온라인 아파트 매물량은 가격변동을 선행하는가?: 거래량의 역할과 매매·전세 시장 비교를 중심으로](https://doi.org/10.24957/hsr.2026.34.3.267){.ptitle}." *주택연구*, 34(3), 267--296.\
-\[Does Online Apartment Listing Volume Lead Price Changes?: The Role of Transaction Volume and a Comparison of Sale and Jeonse Markets. *Housing Studies Review*\]
+**Park, J.** (2026). [Does online apartment listing volume lead price changes? The role of transaction volume and a comparison of sale and jeonse markets](https://doi.org/10.24957/hsr.2026.34.3.267){.ptitle}. *Housing Studies Review*, 34(3), 267--296. (in Korean)
 
 **Park, J.**, & Kim, J. (2019). [Economic impacts of a linear urban park on local businesses: The case of Gyeongui Line Forest Park in Seoul](https://doi.org/10.1016/j.landurbplan.2018.10.001){.ptitle}. *Landscape and Urban Planning*, 181, 139--147.
 
@@ -44,9 +43,9 @@ Yoon, D. K., Kang, J. E., & **Park, J.** (2017). [Exploring environmental inequi
 
 ## Under Review
 
-**Park, J.** "Do renters spend and save less after they begin paying monthly rent? Evidence from South Korea's deposit-only leases." (submitted)
+**Park, J.** Do renters spend and save less after they begin paying monthly rent? Evidence from South Korea's deposit-only leases. Submitted.
 
-**Park, J.** "Measured between branches or from homes? A 1 km closure condition and walking access to bank branches in South Korea, 2019–2026." Under review at *Applied Spatial Analysis and Policy*.
+**Park, J.** Measured between branches or from homes? A 1 km closure condition and walking access to bank branches in South Korea, 2019–2026. Under review, *Applied Spatial Analysis and Policy*.
 
 ## Software
 

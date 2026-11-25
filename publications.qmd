@@ -41,7 +41,7 @@ include-in-header:
 
 ### International
 
-**Park, J.**, Jeong, J., & Kim, J. (in press). What consumers rate highly and what stays open: Sensory experience and business continuity in Seoul's commercial districts. *Cities*.
+**Park, J.**, Jeong, J., & Kim, J. (2026). [What consumers rate highly and what stays open: Sensory experience and business continuity in Seoul's commercial districts](https://doi.org/10.1016/j.cities.2026.107842){.ptitle}. *Cities*, 180, 107842.
 
 **Park, J.**, & Kim, J. (2026). [WiFi sensing for urban analytics: An open-source R toolkit](https://doi.org/10.1177/23998083261492368){.ptitle}. *Environment and Planning B: Urban Analytics and City Science*. Advance online publication.
 

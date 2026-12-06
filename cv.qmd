@@ -39,7 +39,7 @@ include-in-header:
 ---
 
 ::: cv-bar
-[Updated November 2026 · 2 pages]{.cv-updated}
+[Updated December 2026 · 2 pages]{.cv-updated}
 
 [Download PDF](Juhyeon_Park_CV.pdf){.btn .btn-outline-secondary .btn-sm download="Juhyeon_Park_CV.pdf"}
 :::

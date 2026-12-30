@@ -51,7 +51,7 @@ I am an Associate Research Fellow at the Housing & Urban Finance Research Instit
 ## Research Interests
 
 -   **Public space & pedestrian behavior**: WiFi sensing and open-source measurement tools
--   **Commercial district change**: online reviews, sensory experience, and business continuity
+-   **Commercial districts & access to services**: online reviews, business continuity, and walking access to bank branches
 -   **Housing markets & policy**: online listings, *jeonse*–monthly rent transitions, and household outcomes
 -   **AI in urban research** *(exploring)*: LLM agents for simulating residents' responses to housing policy
 

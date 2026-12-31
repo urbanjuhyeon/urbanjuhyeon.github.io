@@ -18,6 +18,7 @@ include-in-header:
         padding-right: 0.03em;
       }
       .quarto-title-meta { display: none !important; }
+      main p { line-height: 1.6; }
       /* journal-article groups: small uppercase gray label */
       main h3 {
         font-size: 0.78rem;

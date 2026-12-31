@@ -8,8 +8,8 @@ $g6-font-size: 100%  !default;
 $figure-caption-font-size: 80% !important;
 $headings-font-weight:  600 !default;
 
-// Base sans-serif: Google Sans for Latin, SUIT for Korean fallback
-$font-family-sans-serif: 'Google Sans Text', 'SUIT', sans-serif;
+// Base sans-serif: Source Sans 3 for Latin (headings stay in Google Sans), SUIT for Korean fallback
+$font-family-sans-serif: 'Source Sans 3', 'SUIT', sans-serif;
 
 // $body-color: black !default;
 
@@ -17,7 +17,7 @@ $font-family-sans-serif: 'Google Sans Text', 'SUIT', sans-serif;
 // @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css");
 // @import url("https://cdn.jsdelivr.net/gh/moonspam/NanumSquare@1.0/nanumsquare.css");
 @import url("https://cdn.jsdelivr.net/gh/wan2land/d2coding/d2coding-ligature-subset.css");
-@import url("https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Text:wght@400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Source+Sans+3:ital,wght@0,400..700;1,400..700&display=swap");
 //@import url("https://cdn.jsdelivr.net/gh/sunn-us/SUIT/fonts/variable/woff2/SUIT-Variable.css");
 //@import url("https://cdn.jsdelivr.net/gh/sunn-us/SUITE/fonts/variable/woff2/SUITE-Variable.css");
 @import url("https://cdn.jsdelivr.net/gh/sunn-us/SUIT/fonts/static/woff2/SUIT.css");
@@ -33,25 +33,30 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 ul, li, ol{
-    font-family: 'Google Sans Text', 'SUIT', sans-serif !important;
-    font-size: 95%;
+    font-family: 'Source Sans 3', 'SUIT', sans-serif !important;
+    font-size: 100%;
     font-weight: 400;
    }
 
 p, fig-caption {
-    font-family: 'Google Sans Text', 'SUIT', sans-serif !important;
-    font-size: 90%;
+    font-family: 'Source Sans 3', 'SUIT', sans-serif !important;
+    font-size: 100%;
     font-weight: 400; 
 }
 
+// No fake italics: Latin uses the real italic font, Korean (SUIT has none) stays upright
+p, li, table, fig-caption, figcaption {
+  font-synthesis-style: none;
+}
+
 table {
-  font-family: 'Google Sans Text', 'SUIT', sans-serif !important;
+  font-family: 'Source Sans 3', 'SUIT', sans-serif !important;
   font-size: 90%;
   font-weight: 400; 
 }
 
 .category{
-  font-family: 'Google Sans Text', 'SUIT', sans-serif !important;
+  font-family: 'Source Sans 3', 'SUIT', sans-serif !important;
   font-size: 90%;
   font-weight: 350;
   text-shadow: -1px -1px 0 rgba(0, 0, 0, .3);
